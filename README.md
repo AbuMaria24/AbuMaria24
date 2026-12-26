@@ -27,7 +27,7 @@ I'm a Computer Science student at the **University of Michigan**, expecting to g
 | Project | Description | Play / Explore |
 |---|---|---|
 | **Siege Control — Castle Defence** | WCC final project: a 2D action-defense game using Godot and C#. Defend the castle, fight enemy waves, collect coins, and purchase upgrades. | [Play game](https://abumaria24.github.io/Siege-Control-Play/) · [GitHub repo](https://github.com/AbuMaria24/Siege-Control-Play) |
-| **The Minion Knight Adventure** | University of Michigan EECS 298 final project: a 3D medieval adventure using Unity, C# and Blender. Features custom characters, rigging, animation, NPC interactions, puzzles, traps, portals, and collectables. | [Play game](https://eecs208.com/student_data/maldwair/The%20Minion%20Knight%20Adventure/builds/2026_12_07_18_52_42/index.html) |
+| **The Minion Knight Adventure** | University of Michigan EECS 298 final project: a 3D medieval adventure using Unity, C# and Blender. Features custom characters, rigging, animation, NPC interactions, puzzles, traps, portals, and collectables. | [Play game](https://eecs208.com/student_data/maldwair/The%20Minion%20Knight%20Adventure/builds/2026_12_10_00_15_24/index.html) |
 
 ## 🎓 Education
 
