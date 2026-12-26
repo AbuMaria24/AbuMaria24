@@ -4,6 +4,8 @@
 
 I'm a Computer Science student at the **University of Michigan**, expecting to graduate in **May 2028**. I enjoy combining software engineering and creativity to develop games, software, and interactive experiences. My interests also include artificial intelligence and automation.
 
+**[🌐 Visit my personal portfolio website](https://abumaria24.github.io/Mohammad_Aldwairi.github.io/)**
+
 **[View my 2027 software engineering résumé (PDF)](./Mohammad_Aldwairi_Resume_2027_DEC10.pdf)**
 
 ### 🛠️ Technical skills
